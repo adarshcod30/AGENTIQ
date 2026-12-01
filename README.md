@@ -652,5 +652,6 @@ MIT. See [LICENSE](LICENSE).
 ## Author
 
 **Adarsh Dwivedi** · [GitHub](https://github.com/adarshcod30)
+**Hiitesh Gour** . [GitHub](https://github.com/hiitesh-g3)
 
 Project link: [github.com/adarshcod30/AGENTIQ](https://github.com/adarshcod30/AGENTIQ)
